@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortalAplicacao", "PortalAplicacao\PortalAplicacao.csproj", "{29B4E972-6C2A-48EF-A7F3-3441F98E7C34}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Itens de Solução", "Itens de Solução", "{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}"
+	ProjectSection(SolutionItems) = preProject
+		Docker-Compose.yml = Docker-Compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29B4E972-6C2A-48EF-A7F3-3441F98E7C34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29B4E972-6C2A-48EF-A7F3-3441F98E7C34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29B4E972-6C2A-48EF-A7F3-3441F98E7C34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29B4E972-6C2A-48EF-A7F3-3441F98E7C34}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7AF3B390-5371-4FB8-9C2E-B9A8949F568B}
+	EndGlobalSection
+EndGlobal

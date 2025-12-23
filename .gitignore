@@ -1,0 +1,95 @@
+# ======================================
+# .NET / ASP.NET Core
+# ======================================
+bin/
+obj/
+out/
+TestResults/
+
+# Build & publish
+**/bin/
+**/obj/
+**/publish/
+
+# Logs
+logs/
+*.log
+
+# ======================================
+# User-specific files
+# ======================================
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ======================================
+# Visual Studio
+# ======================================
+.vs/
+.vscode/
+*.vspscc
+*.vssscc
+*.sln.ide
+
+# ======================================
+# Rider / JetBrains
+# ======================================
+.idea/
+*.sln.iml
+
+# ======================================
+# ASP.NET Core
+# ======================================
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# Secrets
+secrets.json
+*.pfx
+*.snk
+
+# ======================================
+# Environment variables
+# ======================================
+.env
+.env.*
+
+# ======================================
+# NuGet
+# ======================================
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# ======================================
+# Docker
+# ======================================
+docker-compose.override.yml
+
+# ======================================
+# OS files
+# ======================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ======================================
+# Coverage / Tests
+# ======================================
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# ======================================
+# Misc
+# ======================================
+*.tmp
+*.temp
+*.bak
+*.swp
